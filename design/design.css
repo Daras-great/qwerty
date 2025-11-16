@@ -1,0 +1,161 @@
+body{
+	font-family: "Poppins" sans-serif;
+
+}
+.menu{
+	padding: 10px 20px;
+	background-color: purple;
+	color: #fff;
+	border-radius: 15px;
+	border-top-left-radius: 0px;
+	border-buttom-left-radius: 0px;
+	font-weight: bold;
+	width:150px ;
+	height: 100%;
+	position: fixed;
+	top: 0px;
+	left: 0px;     
+}
+.menu a{
+	text-decoration: none;
+	color: #fff;
+	display: block;
+	line-height: 40px;
+	padding: 8px  16px;
+}
+.menu a:hover{
+	color: #000;
+	background-color: #fff;
+}
+.main{
+	width: 50%;
+	margin: 80px 40px 0px 360px;
+}
+.main h1{
+	font-size: 48p;
+}
+h2{
+	color:#45015d ;
+	font-size: 48px;
+	font-weight: 100;
+	margin: 10px 0px;
+}
+.img img{
+	width: 45%;
+	border-radius: 10px;
+	margin: 5px;
+	opacity: 0.7;
+}
+.img img:hover{
+	opacity: 1;
+}
+ hr{
+	width: 100%;
+	border: 5px solid purple ;
+	border-radius: 4px;
+	margin: 20px 0px;
+}
+.services{
+	margin-top: 50px;
+}
+.design{
+	margin-top: 100px;
+}
+.member{
+    margin: 5px;
+	display: inline-block;
+	width: 30%;
+}
+.member img{
+	width: 100%;
+	height: 150px;
+	border-radius: 10px;
+}
+.desg{
+	background-color:lightgrey ;
+	border-radius: 10px;
+	padding:1px 15px;
+}
+.job{
+	opacity: 0.7;
+} 
+.member h3{
+	font-size: 20px;
+}
+.Packages{
+	margin-top: 40px;
+}
+.tariff{
+	display: inline-block;
+	width: 48%;
+	text-align: center;
+	background-color: lightgrey;
+	border-radius:10px;
+}
+.tariff ul{
+	list-style-type: none;
+	padding: 0px;
+	margin: 0px;
+   border-radius: 10px;
+}
+.tariff li{
+	border: 1px grey solid;
+	padding: 20px 0px ;
+
+}
+.tariff .tariff-name{
+ background-color: purple;
+ color: white;
+ border-radius: 10px;
+ padding: 40px;
+ font-size: 20px;
+}
+.tariff .tariff-name2{
+ background-color: red;
+}
+.tariff .button{
+	border-radius: 13px;
+	color:purple;
+	display: inline-block;
+	background-color: white;
+  padding: 8px;
+   margin: 20px;
+   text-decoration: none;
+}
+.redtap{
+	border-radius: 13px;
+	color:white;
+	display: inline-block;
+	background-color: red;
+  padding: 8px;
+   margin: 20px ;
+   text-decoration: none;
+}
+.price{
+	font-weight: bold;
+	font-size: 30px;
+}
+.contact{
+	margin-top: 50px;
+}
+.contact label{
+	display: block;
+	margin-top: 10px;
+}
+.contact input{
+	 width: 100%;
+	 height: 25px;
+	 font-weight: bold;
+}
+.send{
+	width: 98%;
+	background-color: purple;
+	color: white;
+	height: 25px;
+	border-radius: 10px;
+	display: block;
+	text-decoration: none;
+	text-align: center;
+	padding: 11px;
+	margin-top: 15px;
+}
